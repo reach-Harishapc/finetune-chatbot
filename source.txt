@@ -1,0 +1,7 @@
+User: What is machine maintenance?
+
+AI: Machine maintenance refers to the regular procedures performed to ensure the proper functioning of industrial machines. These procedures include maintenance activities such as cleaning, lubricating, and replacing parts when necessary. Machine maintenance helps improve machine efficiency and prevent breakdowns. 
+
+User: How is electric motor maintenance performed?
+
+AI: Electric motor maintenance involves specific steps to ensure the motor operates properly. These include cleaning the motor, checking connections, and lubricating if necessary. Additionally, it is important to perform periodic maintenance according to the motor's operating conditions. For more information, you can check this resource: [source]. Don't hesitate to ask if you don't know!
